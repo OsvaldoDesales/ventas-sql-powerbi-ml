@@ -16,10 +16,10 @@ Entender qué se vende, dónde y cómo evoluciona; segmentar el portafolio de pr
 - ⚠️ Los datos pertenecen a una empresa aliada y **no se publican** (ver `data/README.md`).
 
 ## 🛠️ Herramientas
-Python (pandas, NumPy, Matplotlib, Seaborn, scikit-learn, statsmodels) · SQL (SQL Server; el notebook replica las consultas en SQLite) · Power BI · Jupyter
+Python (pandas, NumPy, Matplotlib, Seaborn, scikit-learn, statsmodels) | SQL (SQL Server; el notebook replica las consultas en SQLite) | Power BI | Jupyter
 
 ## 🔍 Proceso
-1. **Limpieza y transformación:** 2 productos sin código eliminados, nulos de atributos marcados como «NO ESPECIFICADO», revisión de duplicados (0 encontrados) y estandarización de textos, fechas y ventas.
+1. **Limpieza y transformación:** 2 productos sin código eliminados, nulos de atributos marcados como "NO ESPECIFICADO", revisión de duplicados (0 encontrados) y estandarización de textos, fechas y ventas.
 2. **Consolidación sin perder ni duplicar ventas:** uniones con `validate="m:1"` y verificación con `assert` de que se mantienen las 122,002 filas, sin ventas huérfanas.
 3. **Análisis exploratorio (EDA):** distribución de ventas, marcas, segmentos, regiones y tendencia mensual.
 4. **Segmentación con K-Means:** 4 grupos de producto sobre 349 productos (ventas, unidades, precio, promedio y semanas con venta).
@@ -32,7 +32,7 @@ Python (pandas, NumPy, Matplotlib, Seaborn, scikit-learn, statsmodels) · SQL (S
 **Dónde están las ventas**
 - 9.7 % de los registros concentra 62.7 % de las ventas (mediana 53 vs. media 263 por registro).
 - **Cloralex** concentra 48.8 % de las ventas y **Vanish** es la 2.ª marca (19.6 %). El segmento Bleach pesa 68.7 %.
-- El Área 4 es la mayor oportunidad: la región que más vende vende ≈1.75 veces lo que la más baja.
+- El Área 4 es la mayor oportunidad: la región que más vende vende aprox. 1.75 veces lo que la más baja.
 - El promedio semanal de ventas **creció 6.9 %** en 2023 frente a 2022.
 
 ![Ventas por marca y segmento](images/02_ventas_marca_segmento.png)
@@ -58,7 +58,7 @@ El 39 % de los productos genera el 74.5 % de las ventas.
 | Lysol | Promedio móvil de 4 semanas | 11.6 % | 7.3 % |
 
 - **Vanish:** ≈ 15,400 por semana (intervalo 95 % en la semana 12: 11.6 mil – 20.7 mil).
-- **Lysol:** nivel estable de ≈ 337 por semana (intervalo ≈ 264 – 409).
+- **Lysol:** nivel estable de aprox. 337 por semana (intervalo 264 – 409).
 - En Lysol, tras el pico inicial de 2022, los modelos simples superaron a ARIMA.
 
 ![Pronóstico a 12 semanas](images/08_pronostico_12_semanas.png)
